@@ -1,0 +1,23 @@
+# Bài ca mẫu (tiếng H'rê)
+# Chú thích: dòng bắt đầu bằng # là comment, không hiển thị
+# Cấu trúc: [Verse N] hoặc [Chorus] để đánh dấu phần
+
+[Verse 1]
+(Lời tiếng H'rê dòng 1)
+(Lời tiếng H'rê dòng 2)
+(Lời tiếng H'rê dòng 3)
+(Lời tiếng H'rê dòng 4)
+
+[Chorus]
+(Điệp khúc dòng 1)
+(Điệp khúc dòng 2)
+
+[Verse 2]
+(Lời tiếng H'rê dòng 1)
+(Lời tiếng H'rê dòng 2)
+
+[Chorus]
+
+[Verse 3]
+(Lời tiếng H'rê dòng 1)
+(Lời tiếng H'rê dòng 2)

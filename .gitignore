@@ -1,0 +1,52 @@
+# Media files (lưu trên Cloudinary, không trong Git)
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.pdf
+*.epub
+*.mobi
+
+# EXCEPT: cho phép file mẫu nhỏ trong examples/
+!examples/**/*.pdf
+!examples/**/*.mp3
+
+# Build output
+web/.nuxt/
+web/.output/
+web/dist/
+web/node_modules/
+
+# Credentials & secrets — KHÔNG BAO GIỜ commit
+.env
+.env.local
+*.key
+*.pem
+credentials.json
+cloudinary-secret.txt
+
+# Backup tạm
+backup-*/
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (cho scripts/)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated index (sẽ regenerate, không cần commit)
+content/index.json
+content/search-index.json

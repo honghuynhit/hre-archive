@@ -1,0 +1,58 @@
+{
+  "id": "001",
+  "slug": "sach-mau",
+
+  "title": {
+    "hre": "Tên sách tiếng H'rê",
+    "vi": "Tên sách tiếng Việt",
+    "en": "Book Title in English"
+  },
+
+  "type": "scripture",
+  "category": ["bible", "new-testament"],
+
+  "author": {
+    "original": "Apostle Matthew",
+    "translator": "Mục sư Nguyễn Văn A",
+    "year_translated": 2018
+  },
+
+  "description": {
+    "vi": "Mô tả ngắn về cuốn sách bằng tiếng Việt (1-2 câu)",
+    "en": "Short description in English (1-2 sentences)"
+  },
+
+  "media": {
+    "pdf": {
+      "cloudinary_id": "hre-archive/books/001-sach-mau",
+      "url": "https://res.cloudinary.com/[YOUR_CLOUD_NAME]/image/upload/v1/hre-archive/books/001-sach-mau.pdf",
+      "pages": 120,
+      "size_bytes": 8400000,
+      "sha256": "xyz789abc...",
+      "uploaded_at": "2024-03-20T11:00:00Z"
+    },
+    "cover_image": {
+      "cloudinary_id": "hre-archive/books/001-sach-mau-cover",
+      "url": "https://res.cloudinary.com/[YOUR_CLOUD_NAME]/image/upload/v1/hre-archive/books/001-sach-mau-cover.jpg"
+    }
+  },
+
+  "ocr": {
+    "status": "pending",
+    "method": null,
+    "completed_at": null,
+    "quality_notes": "Chưa OCR. Cần dùng AI OCR vì font H'rê không OCR thường được."
+  },
+
+  "permission": {
+    "granted_by": "Mục sư X",
+    "permission_file": "permissions/book-001.pdf",
+    "permission_date": "2024-03-15",
+    "use_restrictions": "free for cultural preservation"
+  },
+
+  "status": "published",
+  "created_at": "2024-03-20T11:00:00Z",
+  "updated_at": "2024-03-20T11:00:00Z",
+  "version": 1
+}

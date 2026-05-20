@@ -1,0 +1,67 @@
+{
+  "id": "001",
+  "slug": "bai-ca-mau",
+  "title": {
+    "hre": "Bài hát mẫu (viết bằng tiếng H'rê ở đây)",
+    "vi": "Bài hát mẫu",
+    "en": "Sample Hymn"
+  },
+  "original": {
+    "title": "Amazing Grace",
+    "language": "en",
+    "composer": "John Newton",
+    "year": 1779,
+    "public_domain": true,
+    "notes": "Bài thánh ca cổ điển, public domain"
+  },
+  "translation": {
+    "translator": "Mục sư Nguyễn Văn A",
+    "translator_role": "Pastor",
+    "year": 2020,
+    "permission_file": "permissions/001-amazing-grace.pdf",
+    "permission_date": "2024-03-15",
+    "notes": "Có thư đồng ý qua email, lưu trong permissions/"
+  },
+  "topics": [
+    "worship",
+    "salvation",
+    "grace"
+  ],
+  "occasions": [
+    "sunday-service",
+    "easter"
+  ],
+  "media": {
+    "audio": {
+      "cloudinary_id": "hre-archive/songs/001-bai-ca-mau",
+      "url": "https://res.cloudinary.com/[YOUR_CLOUD_NAME]/video/upload/v1/hre-archive/songs/001-bai-ca-mau.mp3",
+      "duration_seconds": 245,
+      "bitrate_kbps": 96,
+      "size_bytes": 2944000,
+      "sha256": "abc123def456...",
+      "uploaded_at": "2024-03-20T10:30:00Z"
+    },
+    "sheet_music": {
+      "cloudinary_id": null,
+      "url": null,
+      "notes": "Chưa có bản nhạc số"
+    }
+  },
+  "lyrics": {
+    "file": "001-bai-ca-mau.txt",
+    "language": "hre",
+    "verses_count": 4,
+    "has_chorus": true
+  },
+  "contributors": [
+    {
+      "name": "Tên người upload",
+      "role": "uploader",
+      "date": "2024-03-20"
+    }
+  ],
+  "status": "draft",
+  "updated_at": "2024-03-20T10:30:00Z",
+  "version": 1,
+  "created_at": "2024-03-20T10:00:00Z"
+}
