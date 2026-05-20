@@ -4,10 +4,10 @@
 
 ## Thông tin liên hệ
 
-- **Người khởi tạo:** [Tên của bạn]
-- **Email:** [Email của bạn]
-- **Bắt đầu:** Tháng [X] năm 2025
-- **Website:** https://[tên-miền-của-bạn]
+- **Người khởi tạo:** Đinh Hồng Huỳnh
+- **Email:** honghuynhit@gmail.com
+- **Bắt đầu:** Tháng 05 năm 2026
+- **Website:** https://honghuynhit.github.io/
 
 ## Tổng quan dự án
 
@@ -110,5 +110,5 @@ Trong trường hợp người khởi tạo không còn duy trì được:
 
 ## Lịch sử thay đổi quan trọng
 
-- 2025-XX-XX: Khởi tạo dự án
+- 2026-05-20: Khởi tạo dự án
 - (Cập nhật khi có thay đổi lớn về kiến trúc)
